@@ -1,0 +1,84 @@
+{
+  "item": {
+    "id": "cc.kealnb.memobox",
+    "restype": "quick_app",
+    "name": "腕上备忘录",
+    "description": "《腕上备忘录》是一款为小米手环和 REDMI 手表打造的轻量备忘工具\n出门前，可以在安卓手机上写好待办、购物清单或会议要点，再通过蓝牙发到腕端，抬腕就能查看\n临时有事要记，也不必掏手机：在手环上点「新建」，即可离线输入标题和正文\n支持九宫格拼音、英文和数字。手机发送单条正文支持1000+字\n可做小抄 笔记 小说本 写歌词 记忆本 \n同步器前往手环内下载\n【腕上备忘录】轻至腕上 便至生活",
+    "preview": [
+      "media/15449.png",
+      "media/15454.png",
+      "media/15459.png",
+      "media/15457.png",
+      "media/15453.png",
+      "media/15458.png"
+    ],
+    "icon": "media/15465.jpg",
+    "cover": "media/15463.png",
+    "author": [
+      {
+        "name": "Keal",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "前往爱发电",
+      "url": "https://kealnb.cc",
+      "icon": "link"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.5.10",
+      "file_name": "downloads/腕上备忘录-方屏款-1.5.10.rpk",
+      "versionCode": 23
+    },
+    "xmrw5xring": {
+      "version": "1.5.10",
+      "file_name": "downloads/腕上备忘录-方屏款-1.5.10.rpk",
+      "versionCode": 23
+    },
+    "xmrw6": {
+      "version": "1.5.10",
+      "file_name": "downloads/腕上备忘录-方屏款-1.5.10.rpk",
+      "versionCode": 23
+    },
+    "xmb9p": {
+      "version": "1.5.10",
+      "file_name": "downloads/腕上备忘录-方屏款-1.5.10.rpk",
+      "versionCode": 23
+    },
+    "xmb10p": {
+      "version": "1.5.10",
+      "file_name": "downloads/腕上备忘录-方屏款-1.5.10.rpk",
+      "versionCode": 23
+    },
+    "xmb10": {
+      "version": "1.5.10",
+      "file_name": "downloads/腕上备忘录-胶囊款-1.5.10.rpk",
+      "versionCode": 23
+    },
+    "xmb10nfc": {
+      "version": "1.5.10",
+      "file_name": "downloads/腕上备忘录-胶囊款-1.5.10.rpk",
+      "versionCode": 23
+    },
+    "xmb11": {
+      "version": "1.5.10",
+      "file_name": "downloads/腕上备忘录-胶囊款-1.5.10.rpk",
+      "versionCode": 23
+    },
+    "xmb11nfc": {
+      "version": "1.5.10",
+      "file_name": "downloads/腕上备忘录-胶囊款-1.5.10.rpk",
+      "versionCode": 23
+    },
+    "xmb9": {
+      "version": "1.5.10",
+      "file_name": "downloads/腕上备忘录-胶囊款-1.5.10.rpk",
+      "versionCode": 23
+    }
+  },
+  "ext": {}
+}
